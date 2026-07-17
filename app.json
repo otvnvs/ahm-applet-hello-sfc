@@ -1,0 +1,6 @@
+{
+  "name": "Shell-Test App (SFC)",
+  "svgContent": "<path d='M12 2L2 22h20L12 2z'/>",
+  "files":["index.vue","data.json"]
+}
+
